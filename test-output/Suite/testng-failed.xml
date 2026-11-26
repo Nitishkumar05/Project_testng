@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <groups>
+      <run>
+        <include name="smoke"/>
+        <include name="sanity"/>
+        <include name="reg"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="org.TestNGDemo.Testngdemo1">
+        <methods>
+          <include name="nm1"/>
+          <include name="nm2"/>
+          <include name="nm3"/>
+        </methods>
+      </class> <!-- org.TestNGDemo.Testngdemo1 -->
+      <class name="org.TestNGDemo.Testngdemo">
+        <methods>
+          <include name="nm2"/>
+          <include name="nm1"/>
+          <include name="nm3"/>
+        </methods>
+      </class> <!-- org.TestNGDemo.Testngdemo -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
