@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>FrameWorkClass2</name>
+=======
+	<name>TestNg</name>
+>>>>>>> ac4778086ea20566caaf39e4929c5b9d678b9922
 	<comment></comment>
 	<projects>
 	</projects>
